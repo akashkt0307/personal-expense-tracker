@@ -1,0 +1,13 @@
+#!/bin/sh
+
+echo "Running pre-commit quality check..."
+
+if ! mvn -q -DskipTests compile
+then
+    echo "ERROR: Compilation failed."
+    echo "Commit blocked. Fix the errors and try again."
+    exit 1
+fi
+
+echo "Quality check passed. Commit allowed."
+exit 0
