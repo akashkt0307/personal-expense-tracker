@@ -1,0 +1,32 @@
+name: JavaFX Project CI
+
+on:
+  push:
+    branches:
+      - main
+      - dashboard-module
+      - transaction-module
+      - database-module
+      - reports-module
+
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+          cache: maven
+
+      - name: Build project
+        run: mvn -B clean verify
