@@ -48,7 +48,7 @@ public class ExpenseTrackerApp extends Application {
         balanceLabel.setStyle("-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #17365D;");
 
         VBox incomeCard = createCard("TOTAL INCOME", incomeLabel);
-        VBox expenseCard = createCard("TOTAL EXPENSES", expenseLabel);
+        VBox expenseCard = createCard("TOTAL EXPENSESssssssssssssssssss", expenseLabel);
         VBox balanceCard = createCard("CURRENT BALANCE", balanceLabel);
 
         HBox dashboard = new HBox(15, incomeCard, expenseCard, balanceCard);
