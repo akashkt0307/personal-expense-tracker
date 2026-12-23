@@ -57,7 +57,7 @@ public class ExpenseTrackerApp extends Application {
         HBox.setHgrow(expenseCard, Priority.ALWAYS);
         HBox.setHgrow(balanceCard, Priority.ALWAYS);
 
-        descriptionField.setPromptText("Enter description");
+        descriptionField.setPromptText("Enter descriptionssssssss");
         amountField.setPromptText("Enter amount");
         typeBox.getItems().addAll("Income", "Expense");
         typeBox.setValue("Expense");
